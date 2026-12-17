@@ -21,5 +21,6 @@ submodules/ti_asm_mcp/**
 out/src/test/**
 test-env.json
 test-env.local.json
+releaseTI.ps1
 # Exclude .vsix files
 **/*.vsix
